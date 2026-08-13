@@ -2,7 +2,7 @@
 
 This repository contains de-identified key R code for the manuscript:
 
-**Machine learning-based survival prediction and identification of adjuvant chemotherapy benefit in gastric cancer after first-line neoadjuvant therapy: A multicenter, retrospective, cohort study**
+**Machine learning-based survival prediction and identification of adjuvant chemotherapy benefit in gastric cancer after first-line neoadjuvant chemotherapy: A multicenter, retrospective, cohort study with external validation**
 
 The script provides the core model-development workflow used in the study:
 
@@ -37,3 +37,11 @@ The script was written in R and uses the following main packages:
 ## Notes
 
 The public code removes patient-level data, local file paths, and environment-specific settings while retaining the essential modeling workflow for editorial and reviewer assessment.
+
+## License
+
+MIT License (see `LICENSE`).
+
+## Citation
+
+This repository is archived on Zenodo; please cite the archived version using its DOI.
